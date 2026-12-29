@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Kapıyı Aç</title>
+<meta name="description" content="Karlı bir gecede geçen, seçimlerle ilerleyen 3D korku oyunu.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<link rel="stylesheet" href="css/style.css?v=b5ae3463">
+</head>
+<body>
+<canvas id="c" aria-label="Oyun ekranı"></canvas>
+
+<div id="hud" hidden>
+  <div id="obj"></div>
+  <div id="bat" hidden aria-label="Fener pili"><span>Fener</span><i></i><i></i><i></i><i></i></div>
+  <div id="dot"></div>
+  <button id="prompt" hidden></button>
+</div>
+
+<div id="phone" hidden><div class="scr"><small>Çekiyor: 1 çizgi</small><b>02:47</b><p id="phoneText"></p><em id="phoneBat">Şarj %4</em></div></div>
+<div id="knock" hidden><p id="knockText"></p><div id="dots"><i></i><i></i><i></i><i></i><i></i></div><button id="knockBtn">Vur</button></div>
+<div id="choice" hidden><div id="timer"><i></i></div><div id="opts"></div></div>
+<div id="sub" aria-live="polite" hidden><b></b><span></span></div>
+<div id="card" hidden><small></small><strong></strong></div>
+
+<div id="touch" hidden>
+  <div id="stick"><i></i></div>
+  <button id="tRun">Koş</button>
+  <button id="tLight">Fener</button>
+  <button id="tPause" aria-label="Duraklat">II</button>
+</div>
+
+<div id="fps" hidden></div>
+
+<main id="menu">
+  <h1>Kapıyı Aç</h1>
+  <nav>
+    <button id="bCont" hidden>Devam et</button>
+    <button id="bNew" disabled>Yükleniyor</button>
+    <button id="bSet">Ayarlar</button>
+  </nav>
+  <p id="hint">Kulaklıkla ve karanlıkta oyna. Silah sesi, kan ve ani sesler içerir.</p>
+</main>
+
+<section id="pause" hidden>
+  <h2 id="pauseTitle">Duraklatıldı</h2>
+  <nav id="pauseNav"><button id="bResume">Devam et</button><button id="bQuit">Ana menüye dön</button></nav>
+  <div id="tabs" role="tablist" aria-label="Ayar grupları"></div>
+  <div id="setBody"></div>
+</section>
+
+<section id="end" hidden>
+  <small>Bölüm 1 bitti</small>
+  <h2>Kaza</h2>
+  <ul id="stats"></ul>
+  <p>Sırada: Boş Köy</p>
+  <nav><button id="bAgain">Bölümü tekrar oyna</button><button id="bMenu">Ana menüye dön</button></nav>
+</section>
+
+<script src="vendor/three.min.js"></script>
+<script src="js/sesler.js?v=327bfcdc"></script>
+<script src="js/oyun.js?v=60e38aa6"></script>
+</body>
+</html>
