@@ -5,7 +5,7 @@
 <title>Kapıyı Aç</title>
 <meta name="description" content="Karlı bir gecede geçen, seçimlerle ilerleyen 3D korku oyunu.">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-<link rel="stylesheet" href="css/style.css?v=59a1b6bf">
+<link rel="stylesheet" href="css/style.css?v=93b891c1">
 </head>
 <body>
 <canvas id="c" aria-label="Oyun ekranı"></canvas>
@@ -18,6 +18,8 @@
 </div>
 
 <div id="phone" hidden><div class="scr"><small>Çekiyor: 1 çizgi</small><b>02:47</b><p id="phoneText"></p><em id="phoneBat">Şarj %4</em></div></div>
+<div id="paper" hidden></div>
+<div id="rush" hidden><i></i></div>
 <div id="knock" hidden><p id="knockText"></p><div id="dots"><i></i><i></i><i></i><i></i><i></i></div><button id="knockBtn">Vur</button></div>
 <div id="choice" hidden><div id="timer"><i></i></div><div id="opts"></div></div>
 <div id="sub" aria-live="polite" hidden><b></b><span></span></div>
@@ -34,11 +36,13 @@
 
 <main id="menu">
   <h1>Kapıyı Aç</h1>
-  <nav>
+  <nav id="mainNav">
     <button id="bCont" hidden>Devam et</button>
     <button id="bNew" disabled>Yükleniyor</button>
+    <button id="bChap" disabled>Bölümler</button>
     <button id="bSet">Ayarlar</button>
   </nav>
+  <nav id="chaps" hidden></nav>
   <p id="hint">Kulaklıkla ve karanlıkta oyna. Silah sesi, kan ve ani sesler içerir.</p>
 </main>
 
@@ -50,18 +54,19 @@
 </section>
 
 <section id="end" hidden>
-  <small>Bölüm 1 bitti</small>
-  <h2>Kaza</h2>
+  <small id="endNo"></small>
+  <h2 id="endName"></h2>
   <ul id="stats"></ul>
-  <p>Sırada: Boş Köy</p>
-  <nav><button id="bAgain">Bölümü tekrar oyna</button><button id="bMenu">Ana menüye dön</button></nav>
+  <p id="endNext"></p>
+  <nav><button id="bNext">Sonraki bölüm</button><button id="bAgain">Bölümü tekrar oyna</button><button id="bMenu">Ana menüye dön</button></nav>
 </section>
 
 <script src="vendor/three.min.js"></script>
 <script src="js/varlik1.js?v=89e7abfc"></script>
 <script src="js/varlik2.js?v=b1bffb38"></script>
 <script src="js/varlik3.js?v=ad921d1c"></script>
+<script src="js/varlik4.js?v=387729ea"></script>
 <script src="js/sesler.js?v=ea14e609"></script>
-<script src="js/oyun.js?v=c1a605c5"></script>
+<script src="js/oyun.js?v=96aaeb93"></script>
 </body>
 </html>
